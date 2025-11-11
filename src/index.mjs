@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { BaseMcpServer } from "./server.mjs";
 import { getServerConfig } from "./config.mjs";
